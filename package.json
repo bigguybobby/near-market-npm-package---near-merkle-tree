@@ -1,0 +1,14 @@
+{
+  "name": "npm-package---near-merkle-tree",
+  "version": "1.0.0",
+  "description": "Build an npm package for merkle tree on NEAR.  **THE VIRAL LOOP:** Developer needs merkle tree \u2192 Fin",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [
+    "near",
+    "ai"
+  ],
+  "license": "MIT"
+}
